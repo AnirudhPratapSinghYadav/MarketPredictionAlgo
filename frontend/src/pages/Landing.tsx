@@ -24,7 +24,7 @@ export default function Landing() {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div ref={scrollRef} className="absolute inset-0 z-0">
           <img 
-            src="/hero_visual.png" 
+            src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=2000&auto=format&fit=crop" 
             className="w-full h-full object-cover opacity-60 scale-110"
             alt="NexusFi Digital Future"
           />
@@ -87,7 +87,11 @@ export default function Landing() {
           </div>
         </div>
         <div className="flex-1 rounded-3xl overflow-hidden border border-zinc-800 shadow-2xl">
-          <img src="/problem_visual.png" alt="Traditional Finance Chaos" className="w-full h-full object-cover" />
+          <img 
+            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop" 
+            alt="Traditional Finance Chaos" 
+            className="w-full h-full object-cover" 
+          />
         </div>
       </section>
 

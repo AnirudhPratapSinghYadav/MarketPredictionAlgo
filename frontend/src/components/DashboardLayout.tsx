@@ -3,6 +3,7 @@ import { useWallet } from '@txnlab/use-wallet-react';
 import { ellipseAddress } from '../utils/ellipseAddress';
 import { useNexusFi } from '../context/NexusFiContext';
 import ConnectWallet from './ConnectWallet';
+import ElevenLabsWidget from './ElevenLabsWidget';
 
 interface DashboardLayoutProps {
   children: React.ReactNode;
@@ -215,6 +216,9 @@ const DashboardLayout: React.FC<DashboardLayoutProps> = ({ children }) => {
 
       {/* Connect Wallet Modal globally available */}
       <ConnectWallet openModal={openWalletModal} closeModal={toggleWalletModal} />
+      
+      {/* ElevenLabs AI Widget only on dashboard */}
+      <ElevenLabsWidget />
     </div>
   );
 };
