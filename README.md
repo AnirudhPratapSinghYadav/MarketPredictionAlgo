@@ -2,7 +2,7 @@
 
 **NexusFi** is a premium, professional-grade financial platform built on the **Algorand Blockchain**. It leverages state-of-the-art AI to provide behavioral wealth insights, immersive education, and high-performance trading in a unified "Midnight Black" environment.
 
-### 🌐 Live Demo: [market-prediction-algo.vercel.app](https://market-prediction-algo.vercel.app/)
+### 🌐 Checkout: [market-prediction-algo.vercel.app](https://market-prediction-algo.vercel.app/)
 
 ## 🌌 The Narrative Journey
 
