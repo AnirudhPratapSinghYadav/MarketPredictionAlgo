@@ -1,0 +1,13 @@
+src/components/AdminPanel.tsx(44,17): error TS2345: Argument of type '{ id: string; id_onchain: number; title: string; category: string; endDate: string; endTimeStamp: number; volume: number; liquidity: number; participants: number; aiScore: number; probabilityYes: number; probabilityNo: number; image: string; status: "active"; }' is not assignable to parameter of type 'Market'.
+  Type '{ id: string; id_onchain: number; title: string; category: string; endDate: string; endTimeStamp: number; volume: number; liquidity: number; participants: number; aiScore: number; probabilityYes: number; probabilityNo: number; image: string; status: "active"; }' is missing the following properties from type 'Market': optionA, optionB
+src/components/AssetOptIn.tsx(25,19): error TS7030: Not all code paths return a value.
+src/components/CreateASA.tsx(28,20): error TS7030: Not all code paths return a value.
+src/components/MintNFT.tsx(29,58): error TS2345: Argument of type 'Uint8Array<ArrayBufferLike>' is not assignable to parameter of type 'BufferSource'.
+  Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+    Types of property 'buffer' are incompatible.
+      Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+        Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+          Types of property '[Symbol.toStringTag]' are incompatible.
+            Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/components/MintNFT.tsx(34,18): error TS7030: Not all code paths return a value.
+src/components/SendAlgo.tsx(27,18): error TS7030: Not all code paths return a value.

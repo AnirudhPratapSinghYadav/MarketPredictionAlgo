@@ -1,0 +1,83 @@
+{
+  "tracks": [
+    {
+      "sector": "NexusFi Core: Algorand & Web3",
+      "description": "Master the fundamentals of the Algorand blockchain, decentralized finance (DeFi), and the future of on-chain wealth.",
+      "channelHint": "Algorand Foundation, Coin Bureau, NexusFi Academy",
+      "videos": [
+        {
+          "title": "Algorand: The Future of Finance Explained",
+          "url": "https://www.youtube.com/watch?v=J9H6D_FfDfk"
+        },
+        {
+          "title": "What is DeFi? Decentralized Finance 101",
+          "url": "https://www.youtube.com/watch?v=36T0F_vXlOk"
+        },
+        {
+          "title": "How Smart Contracts Work",
+          "url": "https://www.youtube.com/watch?v=ZE2HxQSffbo"
+        }
+      ]
+    },
+    {
+      "sector": "Strategic Wealth Management",
+      "description": "Go beyond basic savings. Learn the psychology of money, advanced asset allocation, and wealth preservation.",
+      "channelHint": "The Diary Of A CEO, Two Cents, Graham Stephan",
+      "videos": [
+        {
+          "title": "The Psychology of Money: Why We Do What We Do",
+          "url": "https://www.youtube.com/watch?v=T_He6I-Uvj0"
+        },
+        {
+          "title": "Asset Allocation: How to Build a Bulletproof Portfolio",
+          "url": "https://www.youtube.com/watch?v=gvZSpET11ZY"
+        }
+      ]
+    },
+    {
+      "sector": "Budgeting & Cash Flow",
+      "description": "Build monthly budget discipline, improve savings rate, and avoid cash crunch cycles.",
+      "channelHint": "Khan Academy, Two Cents, CA Rachana Ranade",
+      "videos": [
+        {
+          "title": "Budgeting Basics for Beginners",
+          "url": "https://www.youtube.com/watch?v=HQzoZfc3GwQ"
+        },
+        {
+          "title": "How to Build a Monthly Budget",
+          "url": "https://www.youtube.com/watch?v=7L4xQv4fN8A"
+        }
+      ]
+    },
+    {
+      "sector": "Debt Management",
+      "description": "Learn debt avalanche/snowball payoff methods and how to reduce loan interest burden.",
+      "channelHint": "The Financial Diet, Dave Ramsey clips, Pranjal Kamra",
+      "videos": [
+        {
+          "title": "Debt Avalanche vs Debt Snowball",
+          "url": "https://www.youtube.com/watch?v=PvEUj_mRfIo"
+        },
+        {
+          "title": "How to Pay Off Debt Faster",
+          "url": "https://www.youtube.com/watch?v=E4M8_6_B4Xc"
+        }
+      ]
+    },
+    {
+      "sector": "Tax Planning & Insurance",
+      "description": "Understand deductions, tax regimes, and protecting your wealth with smart insurance choices.",
+      "channelHint": "Labour Law Advisor, ClearTax, Ankur Warikoo",
+      "videos": [
+        {
+          "title": "Income Tax Planning Basics",
+          "url": "https://www.youtube.com/watch?v=8QPR5f4MZ5M"
+        },
+        {
+          "title": "Term Insurance vs Life Insurance",
+          "url": "https://www.youtube.com/watch?v=7Q4w7hG2F8Q"
+        }
+      ]
+    }
+  ]
+}
