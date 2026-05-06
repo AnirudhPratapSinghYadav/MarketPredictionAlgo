@@ -152,7 +152,7 @@ export default function GoalForm({ onGoalsChanged }: GoalFormProps) {
       {/* ── Monthly Financials (context for AI Planner) ── */}
       <div className="bg-[#161B22] border border-[#2A2F38] rounded-2xl p-5">
         <div className="flex items-center gap-2 mb-4">
-          <span className="material-symbols-outlined text-[#00FFA3] text-lg">account_balance</span>
+          <span className="material-symbols-outlined text-[#2563EB] text-lg">account_balance</span>
           <h3 className="text-sm font-bold text-slate-300">Your Monthly Financials <span className="text-slate-600 font-normal text-xs">(used by AI Goal Planner)</span></h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

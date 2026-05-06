@@ -12,7 +12,7 @@ const inr = (n: number) =>
 const CATEGORY_COLOR: Record<string, string> = {
   food: '#F59E0B', shopping: '#8B5CF6', transport: '#3B82F6',
   subscription: '#EC4899', utilities: '#06B6D4', health: '#EF4444',
-  entertainment: '#F97316', prediction: '#00FFA3', trading: '#2962FF', other: '#64748B',
+  entertainment: '#F97316', prediction: '#2563EB', trading: '#2962FF', other: '#64748B',
 };
 
 const CATEGORY_ICON: Record<string, string> = {

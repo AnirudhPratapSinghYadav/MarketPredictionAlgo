@@ -105,8 +105,8 @@ const Home: React.FC = () => {
               </div>
               <div className="bg-surface-container p-6 rounded-xl border border-outline-variant/5 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 blur-xl"></div>
-                <span className="text-[#00FFA3] font-label text-[10px] uppercase tracking-widest">Potential Payout</span>
-                <div className="text-3xl font-headline font-black text-[#00FFA3] mt-1">{totalPotential.toFixed(2)} <span className="text-xs opacity-50">ALGO</span></div>
+                <span className="text-[#2563EB] font-label text-[10px] uppercase tracking-widest">Potential Payout</span>
+                <div className="text-3xl font-headline font-black text-[#2563EB] mt-1">{totalPotential.toFixed(2)} <span className="text-xs opacity-50">ALGO</span></div>
               </div>
             </section>
 
@@ -161,7 +161,7 @@ const Home: React.FC = () => {
                         <div className="flex items-center gap-6 md:gap-12 text-sm">
                           <div>
                             <span className="text-on-surface-variant text-[10px] block mb-1">Position</span>
-                            <span className={`font-bold ${pos.outcome === 'YES' ? 'text-[#00FFA3]' : 'text-[#FF4040]'}`}>{pos.outcome}</span>
+                            <span className={`font-bold ${pos.outcome === 'YES' ? 'text-[#2563EB]' : 'text-[#FF4040]'}`}>{pos.outcome}</span>
                           </div>
                           <div>
                             <span className="text-on-surface-variant text-[10px] block mb-1">Amount</span>

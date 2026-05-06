@@ -43,7 +43,7 @@ const Settings: React.FC = () => {
                   <div className="text-sm font-label text-on-surface-variant mt-1 mb-2">
                     {activeAddress ? ellipseAddress(activeAddress, 8) : 'Not Connected'}
                   </div>
-                  <span className="inline-block bg-[#00FFA3]/10 text-[#00FFA3] px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">
+                  <span className="inline-block bg-[#2563EB]/10 text-[#2563EB] px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-widest">
                     {activeAddress ? 'Verified' : 'Guest'}
                   </span>
                 </div>

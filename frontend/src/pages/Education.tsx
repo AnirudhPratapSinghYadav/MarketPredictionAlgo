@@ -44,29 +44,29 @@ export default function Education() {
     <DashboardLayout>
       <div className="min-h-screen bg-background text-on-surface">
         {/* Hero Section */}
-        <div className="relative h-[60vh] overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-b from-blue-600/20 via-background/90 to-background z-10" />
+        <div className="relative h-[70vh] md:h-[60vh] overflow-hidden flex items-center">
+          <div className="absolute inset-0 bg-gradient-to-b from-blue-600/30 via-background/95 to-background z-10" />
           <img 
-            src={`https://img.youtube.com/vi/${getYouTubeId(featuredVideo.url)}/maxresdefault.jpg`}
-            className="absolute inset-0 w-full h-full object-cover opacity-40"
+            src={`https://img.youtube.com/vi/${getYouTubeId(featuredVideo.url)}/hqdefault.jpg`}
+            className="absolute inset-0 w-full h-full object-cover opacity-30"
             alt="Featured"
           />
-          <div className="relative z-20 h-full flex flex-col justify-center px-4 md:px-12 max-w-4xl">
-            <span className="bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full w-fit mb-4">
+          <div className="relative z-20 h-full flex flex-col justify-center px-6 md:px-12 max-w-4xl pt-20">
+            <span className="bg-blue-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full w-fit mb-6">
               Featured Lesson
             </span>
-            <h1 className="text-4xl md:text-6xl font-headline font-black mb-4 tracking-tighter leading-none">
+            <h1 className="text-4xl md:text-6xl font-headline font-black mb-6 tracking-tighter leading-tight">
               NexusFi <span className="text-blue-500">Academy</span>
             </h1>
-            <p className="text-lg md:text-xl text-on-surface-variant mb-8 max-w-2xl leading-relaxed">
+            <p className="text-base md:text-xl text-on-surface-variant mb-10 max-w-2xl leading-relaxed">
               Master the art of wealth creation. From blockchain fundamentals to advanced tactical budgeting, our curated tracks are designed to elevate your financial intelligence.
             </p>
             <div className="flex gap-4">
               <button 
                 onClick={() => setActiveVideo(featuredVideo)}
-                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 transition-all shadow-lg shadow-blue-600/20 active:scale-95"
+                className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-xl font-bold flex items-center gap-3 transition-all shadow-lg shadow-blue-600/30 active:scale-95"
               >
-                <span className="material-symbols-outlined">play_arrow</span>
+                <span className="material-symbols-outlined">play_circle</span>
                 Watch Now
               </button>
             </div>
@@ -98,7 +98,7 @@ export default function Education() {
                     >
                       <div className="relative aspect-video">
                         <img 
-                          src={`https://img.youtube.com/vi/${yid}/mqdefault.jpg`}
+                          src={`https://img.youtube.com/vi/${yid}/hqdefault.jpg`}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                           alt={video.title}
                         />
@@ -109,12 +109,15 @@ export default function Education() {
                         </div>
                       </div>
                       <div className="p-4">
-                        <h3 className="font-bold text-sm line-clamp-2 group-hover:text-blue-400 transition-colors">
+                        <h3 className="font-bold text-sm line-clamp-2 group-hover:text-blue-400 transition-colors min-h-[2.5rem]">
                           {video.title}
                         </h3>
-                        <p className="text-[10px] text-on-surface-variant mt-2 font-bold uppercase tracking-wider opacity-60">
-                          {track.channelHint.split(',')[0]}
-                        </p>
+                        <div className="flex items-center justify-between mt-3">
+                          <p className="text-[10px] text-on-surface-variant font-bold uppercase tracking-wider opacity-60">
+                            {track.channelHint.split(',')[0]}
+                          </p>
+                          <span className="material-symbols-outlined text-xs text-blue-500 opacity-0 group-hover:opacity-100 transition-opacity">play_circle</span>
+                        </div>
                       </div>
                     </div>
                   );

@@ -7,7 +7,7 @@ const inr = (n: number) =>
   new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(n);
 
 const CATEGORY_COLOR: Record<string, string> = {
-  prediction: '#00FFA3', trading: '#2962FF', income: '#22C55E',
+  prediction: '#2563EB', trading: '#2962FF', income: '#22C55E',
 };
 const CATEGORY_ICON: Record<string, string> = {
   prediction: 'casino', trading: 'candlestick_chart', income: 'payments',
@@ -60,7 +60,7 @@ export default function Transactions() {
   });
 
   const categorySegments = [
-    { label: `Predictions (${myPositions.length})`, value: totalWageredINR, color: '#00FFA3' },
+    { label: `Predictions (${myPositions.length})`, value: totalWageredINR, color: '#2563EB' },
     { label: `Buy Trades (${myTrades.filter(t => t.side === 'buy').length})`, value: totalBuyAlgo * ALGO_TO_INR, color: '#2962FF' },
     { label: `Sell Trades (${myTrades.filter(t => t.side === 'sell').length})`, value: totalSellAlgo * ALGO_TO_INR, color: '#22C55E' },
   ].filter(s => s.value > 0);
@@ -92,7 +92,7 @@ export default function Transactions() {
               {[
                 { label: 'Wallet Balance', val: inrBalance, color: 'text-[#2962FF]', icon: 'account_balance_wallet', sub: `${algoBalance.toFixed(2)} ALGO` },
                 { label: 'Total Activity', val: totalActivity, color: 'text-[#8B5CF6]', icon: 'swap_horiz', sub: `${allTxns.length} txns` },
-                { label: 'Predictions Wagered', val: totalWageredINR, color: 'text-[#00FFA3]', icon: 'casino', sub: `${myPositions.length} positions` },
+                { label: 'Predictions Wagered', val: totalWageredINR, color: 'text-[#2563EB]', icon: 'casino', sub: `${myPositions.length} positions` },
                 { label: 'Trade Volume', val: (totalBuyAlgo + totalSellAlgo) * ALGO_TO_INR, color: 'text-[#F59E0B]', icon: 'candlestick_chart', sub: `${myTrades.length} trades` },
               ].map(({ label, val, color, icon, sub }) => (
                 <div key={label} className="bg-[#161B22] border border-[#2A2F38] rounded-xl p-5">

@@ -24,7 +24,7 @@ export default function Landing() {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div ref={scrollRef} className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=2000&auto=format&fit=crop" 
+            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=2070" 
             className="w-full h-full object-cover opacity-60 scale-110"
             alt="NexusFi Digital Future"
           />
@@ -88,7 +88,7 @@ export default function Landing() {
         </div>
         <div className="flex-1 rounded-3xl overflow-hidden border border-zinc-800 shadow-2xl">
           <img 
-            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop" 
+            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=2072" 
             alt="Traditional Finance Chaos" 
             className="w-full h-full object-cover" 
           />
@@ -101,21 +101,33 @@ export default function Landing() {
         
         <div className="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-16">
           <div className="flex-1 grid grid-cols-2 gap-4">
-             <div className="aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 p-8 flex flex-col justify-end gap-3 group hover:border-blue-500/30 transition-all">
-                <span className="material-symbols-outlined text-blue-500 text-4xl">bolt</span>
-                <h4 className="font-bold">Instant On-Chain</h4>
+             <div className="relative aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 overflow-hidden group hover:border-blue-500/30 transition-all">
+                <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity" alt="" />
+                <div className="relative z-10 p-8 flex flex-col justify-end h-full gap-3">
+                  <span className="material-symbols-outlined text-blue-500 text-4xl">bolt</span>
+                  <h4 className="font-bold text-xl uppercase tracking-tighter">Instant On-Chain</h4>
+                </div>
              </div>
-             <div className="aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 p-8 flex flex-col justify-end gap-3 group hover:border-blue-500/30 transition-all">
-                <span className="material-symbols-outlined text-blue-500 text-4xl">psychology</span>
-                <h4 className="font-bold">AI Analytics</h4>
+             <div className="relative aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 overflow-hidden group hover:border-blue-500/30 transition-all">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity" alt="" />
+                <div className="relative z-10 p-8 flex flex-col justify-end h-full gap-3">
+                  <span className="material-symbols-outlined text-blue-500 text-4xl">psychology</span>
+                  <h4 className="font-bold text-xl uppercase tracking-tighter">AI Analytics</h4>
+                </div>
              </div>
-             <div className="aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 p-8 flex flex-col justify-end gap-3 group hover:border-blue-500/30 transition-all">
-                <span className="material-symbols-outlined text-blue-500 text-4xl">school</span>
-                <h4 className="font-bold">Nexus Academy</h4>
+             <div className="relative aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 overflow-hidden group hover:border-blue-500/30 transition-all">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity" alt="" />
+                <div className="relative z-10 p-8 flex flex-col justify-end h-full gap-3">
+                  <span className="material-symbols-outlined text-blue-500 text-4xl">school</span>
+                  <h4 className="font-bold text-xl uppercase tracking-tighter">Nexus Academy</h4>
+                </div>
              </div>
-             <div className="aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 p-8 flex flex-col justify-end gap-3 group hover:border-blue-500/30 transition-all">
-                <span className="material-symbols-outlined text-blue-500 text-4xl">shield_person</span>
-                <h4 className="font-bold">True Ownership</h4>
+             <div className="relative aspect-square bg-zinc-900 rounded-3xl border border-blue-500/10 overflow-hidden group hover:border-blue-500/30 transition-all">
+                <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=800" className="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:opacity-40 transition-opacity" alt="" />
+                <div className="relative z-10 p-8 flex flex-col justify-end h-full gap-3">
+                  <span className="material-symbols-outlined text-blue-500 text-4xl">shield_person</span>
+                  <h4 className="font-bold text-xl uppercase tracking-tighter">True Ownership</h4>
+                </div>
              </div>
           </div>
           

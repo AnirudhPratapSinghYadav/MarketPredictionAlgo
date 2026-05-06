@@ -202,7 +202,7 @@ export default function GoalAgentPlan({ goal, monthlyIncome, monthlyExpenses }: 
                 }`}
               >
                 {style.label}
-                {isRecommended && <span className="ml-1 text-[#00FFA3] font-bold">✓</span>}
+                {isRecommended && <span className="ml-1 text-[#2563EB] font-bold">✓</span>}
               </button>
             );
           })}
@@ -272,7 +272,7 @@ export default function GoalAgentPlan({ goal, monthlyIncome, monthlyExpenses }: 
                     <p className="text-[10px] text-slate-500">Month {m.month}</p>
                     <p className="text-sm font-bold text-slate-100 mt-0.5">{inr(m.corpus)}</p>
                     <div className="w-full h-1 bg-[#2A2F38] rounded-full mt-1.5 overflow-hidden">
-                      <div className="h-1 bg-[#00FFA3] rounded-full" style={{ width: `${Math.min(m.progress_pct, 100)}%` }} />
+                      <div className="h-1 bg-[#2563EB] rounded-full" style={{ width: `${Math.min(m.progress_pct, 100)}%` }} />
                     </div>
                     <p className="text-[10px] text-slate-500 mt-1">{m.progress_pct?.toFixed(0)}%</p>
                   </div>

@@ -277,8 +277,8 @@ const TradingTerminal: React.FC = () => {
       },
       crosshair: {
         mode: 0,
-        vertLine: { color: isDark ? '#00FFA340' : '#006D4340', style: 2 },
-        horzLine: { color: isDark ? '#00FFA340' : '#006D4340', style: 2 },
+        vertLine: { color: isDark ? '#2563EB40' : '#006D4340', style: 2 },
+        horzLine: { color: isDark ? '#2563EB40' : '#006D4340', style: 2 },
       },
       rightPriceScale: { borderColor: isDark ? '#1c2025' : '#dce2e9' },
       timeScale: {
@@ -292,12 +292,12 @@ const TradingTerminal: React.FC = () => {
 
     if (assetType === 'crypto' && candleData.length > 0) {
       const candleSeries = chart.addSeries(CandlestickSeries, {
-        upColor: '#00FFA3',
+        upColor: '#2563EB',
         downColor: '#ff4976',
         borderDownColor: '#ff4976',
-        borderUpColor: '#00FFA3',
+        borderUpColor: '#2563EB',
         wickDownColor: '#ff497680',
-        wickUpColor: '#00FFA380',
+        wickUpColor: '#2563EB80',
       });
       const formatted: CandlestickData<Time>[] = candleData.map(k => ({
         time: k.time as Time, open: k.open, high: k.high, low: k.low, close: k.close,
@@ -306,11 +306,11 @@ const TradingTerminal: React.FC = () => {
       seriesRef.current = candleSeries;
     } else if (assetType === 'stock' && stockPriceHistory.length > 0) {
       const lineSeries = chart.addSeries(LineSeries, {
-        color: '#00FFA3',
+        color: '#2563EB',
         lineWidth: 2,
         crosshairMarkerVisible: true,
         crosshairMarkerRadius: 4,
-        crosshairMarkerBackgroundColor: '#00FFA3',
+        crosshairMarkerBackgroundColor: '#2563EB',
       });
       const formatted: LineData<Time>[] = stockPriceHistory.map(p => ({
         time: p.time as Time, value: p.value,
@@ -789,7 +789,7 @@ const TradingTerminal: React.FC = () => {
                       {algoAmount && Number(algoAmount) > 0 && currentPrice > 0 && (
                         <div className="flex justify-between text-xs pt-1">
                           <span className="text-on-surface-variant">Est. Quantity</span>
-                          <span className="font-bold text-[#00FFA3]">
+                          <span className="font-bold text-[#2563EB]">
                             {((Number(algoAmount) * SIM_EXCHANGE_RATE_INR) / currentPriceInINR).toFixed(assetType === 'crypto' ? 6 : 2)} {displaySymbol}
                           </span>
                         </div>

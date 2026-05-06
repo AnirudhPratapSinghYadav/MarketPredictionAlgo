@@ -209,7 +209,7 @@ const Dashboard: React.FC = () => {
       riskLevel,
       allocation: [
         { name: 'Crypto Trading', percent: cryptoTradingPercent, color: '#8B5CF6' },
-        { name: 'Prediction Markets', percent: normalizedPredictionPercent, color: '#00FFA3' },
+        { name: 'Prediction Markets', percent: normalizedPredictionPercent, color: '#2563EB' },
         { name: 'ALGO Holdings', percent: algoHoldingsPercent, color: '#3B82F6' },
         { name: 'Reserve', percent: reservePercent, color: '#F59E0B' },
       ],
@@ -266,7 +266,7 @@ Provide a JSON response with this exact structure (no markdown, just raw JSON):
   "riskLevel": "Low/Medium/High based on current conditions",
   "allocation": [
     {"name": "Crypto Trading", "percent": 35, "color": "#8B5CF6"},
-    {"name": "Prediction Markets", "percent": 25, "color": "#00FFA3"},
+    {"name": "Prediction Markets", "percent": 25, "color": "#2563EB"},
     {"name": "ALGO Holdings", "percent": 25, "color": "#3B82F6"},
     {"name": "Reserve", "percent": 15, "color": "#F59E0B"}
   ]
@@ -404,8 +404,8 @@ Respond ONLY with valid JSON. No additional text.`
           </div>
           <div className="bg-surface-container p-6 rounded-xl border border-outline-variant/5 relative overflow-hidden">
             <div className="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 blur-xl"></div>
-            <span className="text-[#00FFA3] font-label text-[10px] uppercase tracking-widest">Potential Payout</span>
-            <div className="text-2xl font-headline font-black text-[#00FFA3] mt-1">{totalPotential.toFixed(2)} <span className="text-xs opacity-50">ALGO</span></div>
+            <span className="text-[#2563EB] font-label text-[10px] uppercase tracking-widest">Potential Payout</span>
+            <div className="text-2xl font-headline font-black text-[#2563EB] mt-1">{totalPotential.toFixed(2)} <span className="text-xs opacity-50">ALGO</span></div>
           </div>
         </section>
 
@@ -465,7 +465,7 @@ Respond ONLY with valid JSON. No additional text.`
                               <span className="text-[10px] text-on-surface-variant hidden md:inline">{opp.reason}</span>
                               <div className="w-8 h-8 rounded-full flex items-center justify-center text-[10px] font-black"
                                 style={{
-                                  background: `conic-gradient(${opp.confidence >= 80 ? '#00FFA3' : opp.confidence >= 60 ? '#F59E0B' : '#EF4444'} ${opp.confidence}%, transparent 0%)`,
+                                  background: `conic-gradient(${opp.confidence >= 80 ? '#2563EB' : opp.confidence >= 60 ? '#F59E0B' : '#EF4444'} ${opp.confidence}%, transparent 0%)`,
                                 }}>
                                 <span className="bg-surface-container rounded-full w-6 h-6 flex items-center justify-center text-on-surface">
                                   {opp.confidence}
@@ -772,7 +772,7 @@ Respond ONLY with valid JSON. No additional text.`
                           <p className="text-[10px] text-on-surface-variant">{market?.category || ''}</p>
                         </div>
                         <div className="md:col-span-2 md:text-center">
-                          <span className={`font-bold text-sm ${pos.outcome === 'YES' ? 'text-[#00FFA3]' : 'text-[#FF4040]'}`}>{pos.outcome}</span>
+                          <span className={`font-bold text-sm ${pos.outcome === 'YES' ? 'text-[#2563EB]' : 'text-[#FF4040]'}`}>{pos.outcome}</span>
                         </div>
                         <div className="md:col-span-2 md:text-center">
                           <span className="font-bold text-sm">{pos.amount} <span className="text-xs opacity-50">ALGO</span></span>

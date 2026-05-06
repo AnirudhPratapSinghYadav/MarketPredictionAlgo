@@ -197,7 +197,7 @@ Use bullet points. Start lines with numbers or metrics. Highlight data in bold. 
                 className={`absolute top-0 right-0 flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all border ${
                   isSpeaking
                     ? 'bg-[#EF4444]/15 text-[#EF4444] border-[#EF4444]/30 hover:bg-[#EF4444]/25 shadow-[0_0_12px_rgba(239,68,68,0.2)]'
-                    : 'bg-[#00FFA3]/10 text-[#00FFA3] border-[#00FFA3]/30 hover:bg-[#00FFA3]/20 shadow-[0_0_12px_rgba(0,255,163,0.1)]'
+                    : 'bg-[#2563EB]/10 text-[#2563EB] border-[#2563EB]/30 hover:bg-[#2563EB]/20 shadow-[0_0_12px_rgba(0,255,163,0.1)]'
                 }`}
                 title={isSpeaking ? 'Stop speaking' : 'Read report aloud'}
               >

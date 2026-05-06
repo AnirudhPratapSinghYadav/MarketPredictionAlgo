@@ -46,7 +46,7 @@ const DashboardLayout: React.FC<DashboardLayoutProps> = ({ children }) => {
   const sideItemActiveClass =
     themeMode === 'light'
       ? 'flex items-center gap-3 bg-surface-container-highest text-primary-container rounded-full mx-2 px-4 py-3 border-l-4 border-primary-container font-body text-sm font-semibold cursor-pointer'
-      : 'flex items-center gap-3 bg-[#181c21] text-[#00FFA3] rounded-full mx-2 px-4 py-3 border-l-4 border-[#00FFA3] font-body text-sm font-semibold cursor-pointer';
+      : 'flex items-center gap-3 bg-[#181c21] text-[#2563EB] rounded-full mx-2 px-4 py-3 border-l-4 border-[#2563EB] font-body text-sm font-semibold cursor-pointer';
 
   const sideItemClass =
     themeMode === 'light'

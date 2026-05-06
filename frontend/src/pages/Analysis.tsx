@@ -53,7 +53,7 @@ export default function Analysis() {
     history, addHistoryRecord,
   } = useAnalysis();
 
-  const chartColors = ['#2962FF', '#00FFA3', '#22C55E', '#F59E0B', '#EF4444', '#8B5CF6', '#F43F5E', '#14B8A6', '#D946EF', '#F97316', '#EC4899', '#06B6D4', '#A78BFA'];
+  const chartColors = ['#2962FF', '#2563EB', '#22C55E', '#F59E0B', '#EF4444', '#8B5CF6', '#F43F5E', '#14B8A6', '#D946EF', '#F97316', '#EC4899', '#06B6D4', '#A78BFA'];
 
   const handleFileUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
@@ -255,7 +255,7 @@ export default function Analysis() {
 
   const portfolioSegments = [
     { label: 'ALGO Holdings', value: inrBalance, color: '#2962FF' },
-    { label: 'Active Positions', value: totalPotentialINR, color: '#00FFA3' },
+    { label: 'Active Positions', value: totalPotentialINR, color: '#2563EB' },
     { label: 'Won (Realized)', value: totalWonINR, color: '#22C55E' },
   ].filter(s => s.value > 0);
 
@@ -267,7 +267,7 @@ export default function Analysis() {
 
   const statCards = [
     { label: 'ALGO Balance', val: `${algoBalance.toFixed(2)} ALGO`, sub: inr(inrBalance), color: 'text-[#2962FF]', icon: 'account_balance_wallet' },
-    { label: 'Net Worth (INR)', val: inr(netWorthINR), sub: `at ₹${ALGO_TO_INR.toLocaleString()}/ALGO`, color: 'text-[#00FFA3]', icon: 'trending_up' },
+    { label: 'Net Worth (INR)', val: inr(netWorthINR), sub: `at ₹${ALGO_TO_INR.toLocaleString()}/ALGO`, color: 'text-[#2563EB]', icon: 'trending_up' },
     { label: 'Total Wagered', val: inr(totalWageredINR), sub: `${myTrades.length} trades`, color: 'text-[#F59E0B]', icon: 'casino' },
     { label: 'Potential Payout', val: inr(totalPotentialINR), sub: `${activePositions.length} active`, color: 'text-[#22C55E]', icon: 'payments' },
   ];
@@ -297,14 +297,14 @@ export default function Analysis() {
           <>
             {/* AI Analysis Section */}
             <div className="bg-[#161B22] border border-[#2962FF]/40 shadow-lg shadow-[#2962FF]/5 rounded-xl p-6 relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-48 h-48 bg-[#00FFA3] opacity-5 rounded-full blur-3xl"></div>
+              <div className="absolute top-0 right-0 w-48 h-48 bg-[#2563EB] opacity-5 rounded-full blur-3xl"></div>
               <div className="absolute bottom-0 left-0 w-32 h-32 bg-[#2962FF] opacity-10 rounded-full blur-2xl"></div>
 
               <div className="relative z-10">
                 {/* Title */}
                 <div className="mb-8 text-left max-w-3xl">
                   <div className="flex items-center gap-2 mb-3">
-                    <span className="material-symbols-outlined text-[#00FFA3] text-2xl">auto_awesome</span>
+                    <span className="material-symbols-outlined text-[#2563EB] text-2xl">auto_awesome</span>
                     <h3 className="text-xl font-bold text-slate-100">
                       Predictive Expense Analysis
                       <span className="text-[10px] bg-[#2962FF]/20 text-[#2962FF] px-2 py-0.5 rounded ml-3 uppercase tracking-wider">Beta Plugin</span>
@@ -352,7 +352,7 @@ export default function Analysis() {
                   <div className="relative mt-4 mb-6 pt-6 border-t border-[#2A2F38]">
                     <div className="flex items-start gap-4 p-6 bg-gradient-to-r from-[#161B22] to-[#0E1117] rounded-xl border border-[#2962FF]/20 relative overflow-hidden">
                       <div className="absolute -left-12 -top-12 w-32 h-32 bg-[#2962FF]/10 blur-2xl rounded-full"></div>
-                      <span className={`material-symbols-outlined shrink-0 text-2xl ${isThinking ? 'animate-pulse text-[#00FFA3]' : 'text-[#2962FF]'}`}>smart_toy</span>
+                      <span className={`material-symbols-outlined shrink-0 text-2xl ${isThinking ? 'animate-pulse text-[#2563EB]' : 'text-[#2962FF]'}`}>smart_toy</span>
                       <div className="flex-1">
                         <h4 className="text-base font-bold text-slate-100 flex items-center gap-3 mb-4">
                           Analyzed Report
@@ -363,7 +363,7 @@ export default function Analysis() {
                               className={`ml-auto flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition-all border ${
                                 isSpeaking
                                   ? 'bg-[#EF4444]/15 text-[#EF4444] border-[#EF4444]/30 hover:bg-[#EF4444]/25 shadow-[0_0_12px_rgba(239,68,68,0.2)]'
-                                  : 'bg-[#00FFA3]/10 text-[#00FFA3] border-[#00FFA3]/30 hover:bg-[#00FFA3]/20 shadow-[0_0_12px_rgba(0,255,163,0.1)]'
+                                  : 'bg-[#2563EB]/10 text-[#2563EB] border-[#2563EB]/30 hover:bg-[#2563EB]/20 shadow-[0_0_12px_rgba(0,255,163,0.1)]'
                               }`}
                               title={isSpeaking ? 'Stop speaking' : 'Read report aloud'}
                             >
@@ -381,7 +381,7 @@ export default function Analysis() {
                             aiSummary.split('\n').filter(line => line.trim().length > 0).map((line, idx) => {
                               const cleanLine = line.replace(/[*#_]/g, '');
                               if (cleanLine.trim().startsWith('-') || cleanLine.trim().startsWith('•')) {
-                                return <p key={idx} className="ml-4 flex items-start gap-2"><span className="text-[#00FFA3] shrink-0 mt-0.5">•</span> <span>{cleanLine.replace(/^[-•]/, '').trim()}</span></p>;
+                                return <p key={idx} className="ml-4 flex items-start gap-2"><span className="text-[#2563EB] shrink-0 mt-0.5">•</span> <span>{cleanLine.replace(/^[-•]/, '').trim()}</span></p>;
                               }
                               return <p key={idx}>{cleanLine.trim()}</p>;
                             })
@@ -419,7 +419,7 @@ export default function Analysis() {
                     <button
                       onClick={handleDownloadPDF}
                       disabled={isDownloading || isThinking}
-                      className={`flex items-center gap-2 ${isDownloading || isThinking ? 'bg-slate-800 text-slate-500 cursor-not-allowed border-[#2A2F38]' : 'bg-[#161B22] border-[#00FFA3]/50 text-[#00FFA3] hover:bg-[#00FFA3]/10 shadow-[0_4px_20px_rgba(0,255,163,0.15)]'} border font-bold py-3 px-6 rounded-xl text-sm uppercase tracking-widest transition-all`}
+                      className={`flex items-center gap-2 ${isDownloading || isThinking ? 'bg-slate-800 text-slate-500 cursor-not-allowed border-[#2A2F38]' : 'bg-[#161B22] border-[#2563EB]/50 text-[#2563EB] hover:bg-[#2563EB]/10 shadow-[0_4px_20px_rgba(0,255,163,0.15)]'} border font-bold py-3 px-6 rounded-xl text-sm uppercase tracking-widest transition-all`}
                     >
                       <span className={`material-symbols-outlined text-[18px] ${isDownloading || isThinking ? 'animate-spin' : ''}`}>
                         {isDownloading || isThinking ? 'sync' : 'picture_as_pdf'}
@@ -434,15 +434,15 @@ export default function Analysis() {
             {/* ── History Section ── */}
             {history.length > 0 && (
               <div className="bg-gradient-to-br from-[#161B22] to-[#0E1117] border border-[#2A2F38] shadow-lg rounded-xl p-6 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-40 h-40 bg-[#00FFA3]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+                <div className="absolute top-0 right-0 w-40 h-40 bg-[#2563EB]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
                 <div className="flex items-center gap-3 mb-6 relative z-10">
-                  <span className="material-symbols-outlined text-[#00FFA3] text-2xl">history</span>
+                  <span className="material-symbols-outlined text-[#2563EB] text-2xl">history</span>
                   <h3 className="text-xl font-bold text-slate-100 uppercase tracking-wide">Previous Analysis Records</h3>
-                  <span className="text-[10px] bg-[#00FFA3]/10 text-[#00FFA3] border border-[#00FFA3]/20 px-2 py-0.5 rounded font-bold">{history.length} UPLOADS</span>
+                  <span className="text-[10px] bg-[#2563EB]/10 text-[#2563EB] border border-[#2563EB]/20 px-2 py-0.5 rounded font-bold">{history.length} UPLOADS</span>
                 </div>
                 <div className="space-y-3 relative z-10 max-h-[420px] overflow-y-auto pr-1">
                   {history.map((record, idx) => (
-                    <div key={record.id} className={`bg-[#0E1117] rounded-xl p-5 border transition-colors ${idx === 0 ? 'border-[#2962FF]/40' : 'border-[#2A2F38] hover:border-[#00FFA3]/30'}`}>
+                    <div key={record.id} className={`bg-[#0E1117] rounded-xl p-5 border transition-colors ${idx === 0 ? 'border-[#2962FF]/40' : 'border-[#2A2F38] hover:border-[#2563EB]/30'}`}>
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3 pb-2 border-b border-[#2A2F38]/50">
                         <div className="flex items-center gap-3">
                           {idx === 0 && <span className="text-[9px] bg-[#2962FF]/20 text-[#2962FF] border border-[#2962FF]/30 px-1.5 py-0.5 rounded font-bold">LATEST</span>}
@@ -451,7 +451,7 @@ export default function Analysis() {
                         </div>
                         <div className="flex items-center gap-3">
                           <span className="text-slate-500 text-xs">Top: <span className="text-[#F59E0B] font-bold">{record.topCategory}</span></span>
-                          <span className="text-[#00FFA3] text-[10px] px-2 py-0.5 bg-[#00FFA3]/10 border border-[#00FFA3]/20 rounded font-bold">
+                          <span className="text-[#2563EB] text-[10px] px-2 py-0.5 bg-[#2563EB]/10 border border-[#2563EB]/20 rounded font-bold">
                             {new Date(record.id).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}
                           </span>
                         </div>
@@ -509,7 +509,7 @@ export default function Analysis() {
             </div>
 
             {/* ALGO Rate Card */}
-            <div className="bg-gradient-to-r from-[#2962FF]/10 to-[#00FFA3]/5 border border-[#2962FF]/20 rounded-xl p-5">
+            <div className="bg-gradient-to-r from-[#2962FF]/10 to-[#2563EB]/5 border border-[#2962FF]/20 rounded-xl p-5">
               <div className="flex items-center gap-3 mb-3">
                 <span className="material-symbols-outlined text-[#2962FF]">info</span>
                 <h3 className="font-bold text-slate-100">Valuation Basis</h3>

@@ -9,7 +9,7 @@ const TYPE_ICON: Record<string, string> = {
   Predictions: 'casino', Trading: 'candlestick_chart', Balance: 'account_balance_wallet',
 };
 const TYPE_COLOR: Record<string, string> = {
-  Predictions: '#00FFA3', Trading: '#2962FF', Balance: '#8B5CF6',
+  Predictions: '#2563EB', Trading: '#2962FF', Balance: '#8B5CF6',
 };
 
 export default function Income() {
@@ -24,13 +24,13 @@ export default function Income() {
 
   const sourceSegments = [
     { label: `Wallet Balance (${algoBalance.toFixed(2)} ALGO)`, value: inrBalance, color: '#8B5CF6' },
-    { label: `Won Predictions (${wonPositions.length})`, value: totalWonINR, color: '#00FFA3' },
+    { label: `Won Predictions (${wonPositions.length})`, value: totalWonINR, color: '#2563EB' },
     { label: `Trade Sales (${totalSellAlgo.toFixed(2)} ALGO)`, value: tradeIncomeINR, color: '#2962FF' },
   ].filter(s => s.value > 0);
 
   const statCards = [
     { label: 'Wallet (INR)', val: inrBalance, color: 'text-[#8B5CF6]', icon: 'account_balance_wallet', sub: `${algoBalance.toFixed(2)} ALGO` },
-    { label: 'Won Predictions', val: totalWonINR, color: 'text-[#00FFA3]', icon: 'casino', sub: `${wonPositions.length} wins` },
+    { label: 'Won Predictions', val: totalWonINR, color: 'text-[#2563EB]', icon: 'casino', sub: `${wonPositions.length} wins` },
     { label: 'Trade Revenue', val: tradeIncomeINR, color: 'text-[#2962FF]', icon: 'candlestick_chart', sub: `${totalSellAlgo.toFixed(2)} ALGO sold` },
     { label: 'Net Trade P&L', val: netTradeAlgo * ALGO_TO_INR, color: netTradeAlgo >= 0 ? 'text-[#22C55E]' : 'text-[#EF4444]', icon: netTradeAlgo >= 0 ? 'trending_up' : 'trending_down', sub: `${netTradeAlgo.toFixed(3)} ALGO net` },
   ];

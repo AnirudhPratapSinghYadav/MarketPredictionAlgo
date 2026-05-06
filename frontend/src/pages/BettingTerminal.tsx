@@ -286,7 +286,7 @@ const BettingTerminal: React.FC = () => {
                       <path
                         d={chartPoints}
                         fill="none"
-                        stroke={selectedOutcome === 0 ? "#00FFA3" : "#ffb4ab"}
+                        stroke={selectedOutcome === 0 ? "#2563EB" : "#ffb4ab"}
                         strokeWidth="1.5"
                       />
                     </svg>

@@ -114,7 +114,7 @@ export default function Profile() {
               </div>
               <div className="flex justify-between text-sm py-2 border-b border-[#2A2F38]">
                 <span className="text-slate-500">Net Worth (est.)</span>
-                <span className="font-medium text-[#00FFA3]">{inr(netWorthINR)}</span>
+                <span className="font-medium text-[#2563EB]">{inr(netWorthINR)}</span>
               </div>
               <div className="flex justify-between text-sm py-2 border-b border-[#2A2F38]">
                 <span className="text-slate-500">Valuation Rate</span>

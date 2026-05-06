@@ -21,7 +21,7 @@ export default function Investments() {
 
   const portfolioSegments = [
     { label: 'ALGO Holdings', value: inrBalance, color: '#2962FF' },
-    { label: 'Active Prediction Positions', value: totalPotentialINR, color: '#00FFA3' },
+    { label: 'Active Prediction Positions', value: totalPotentialINR, color: '#2563EB' },
     { label: 'Trade Positions', value: totalBuyINR, color: '#8B5CF6' },
   ].filter(s => s.value > 0);
 
@@ -58,7 +58,7 @@ export default function Investments() {
               <div className="bg-[#161B22] border border-[#2A2F38] rounded-xl p-5">
                 <div className="flex items-center justify-between mb-2">
                   <p className="text-xs text-slate-500">Active Predictions</p>
-                  <span className="material-symbols-outlined text-xl text-[#00FFA3]">casino</span>
+                  <span className="material-symbols-outlined text-xl text-[#2563EB]">casino</span>
                 </div>
                 <p className="text-xl font-bold text-slate-100">{inr(totalWageredINR)}</p>
                 <p className="text-xs text-slate-500 mt-1">{activePositions.length} positions</p>
@@ -131,15 +131,15 @@ export default function Investments() {
                 {/* Prediction positions block */}
                 {activePositions.length > 0 && (
                   <div className="flex items-start gap-4 p-4 bg-[#1F2630] rounded-xl border border-[#2A2F38]">
-                    <div className="size-12 rounded-xl flex items-center justify-center bg-[#00FFA3]/10 flex-shrink-0">
-                      <span className="material-symbols-outlined text-2xl text-[#00FFA3]">casino</span>
+                    <div className="size-12 rounded-xl flex items-center justify-center bg-[#2563EB]/10 flex-shrink-0">
+                      <span className="material-symbols-outlined text-2xl text-[#2563EB]">casino</span>
                     </div>
                     <div>
                       <h4 className="text-base font-semibold text-slate-100">Prediction Markets</h4>
-                      <span className="inline-flex px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide bg-[#00FFA3]/10 text-[#00FFA3] mt-1">Speculative</span>
+                      <span className="inline-flex px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide bg-[#2563EB]/10 text-[#2563EB] mt-1">Speculative</span>
                       <div className="grid grid-cols-2 gap-3 mt-3">
                         <div><p className="text-xs text-slate-500">Wagered</p><p className="text-sm font-bold text-slate-100">{inr(totalWageredINR)}</p></div>
-                        <div><p className="text-xs text-slate-500">Potential</p><p className="text-sm font-bold text-[#00FFA3]">{inr(totalPotentialINR)}</p></div>
+                        <div><p className="text-xs text-slate-500">Potential</p><p className="text-sm font-bold text-[#2563EB]">{inr(totalPotentialINR)}</p></div>
                       </div>
                     </div>
                   </div>

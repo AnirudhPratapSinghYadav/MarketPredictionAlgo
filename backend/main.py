@@ -115,7 +115,7 @@ PAGE_W, PAGE_H = A4
 MARGIN = 40
 BRAND_DARK   = colors.HexColor("#1A1A2E") 
 BRAND_MID    = colors.HexColor("#16213E")
-BRAND_ACCENT = colors.HexColor("#00FFA3")
+BRAND_ACCENT = colors.HexColor("#2563EB")
 TEXT_BODY    = colors.HexColor("#2E2E2E")
 TEXT_MUTED   = colors.HexColor("#666666")
 
@@ -249,8 +249,8 @@ RULES — follow strictly:
     try:
         # Try Gemini first if API key is present (best for production)
         if GEMINI_API_KEY:
-            # Using models/gemini-2.5-flash because 2.0 quota is exhausted and 1.5 is deprecated
-            model_gemini = genai.GenerativeModel("models/gemini-2.5-flash")
+            # Using models/gemini-1.5-flash for stability
+            model_gemini = genai.GenerativeModel("models/gemini-1.5-flash")
             response = model_gemini.generate_content(prompt)
             return {"summary": sanitize_currency(response.text.strip())}
             

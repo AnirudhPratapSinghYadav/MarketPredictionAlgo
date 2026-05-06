@@ -28,11 +28,11 @@ const Home: React.FC<HomeProps> = () => {
       {/* ====== TopAppBar — from stitch ====== */}
       <header className="fixed top-0 w-full z-50 flex justify-between items-center px-8 h-20 bg-[#101419]/60 backdrop-blur-xl bg-gradient-to-b from-[#7C3AED]/5 to-transparent shadow-[0_20px_40px_rgba(0,255,163,0.08)]">
         <div className="flex items-center gap-12">
-          <div className="text-2xl font-black text-[#00FFA3] tracking-tighter font-headline">NexusFi</div>
+          <div className="text-2xl font-black text-[#2563EB] tracking-tighter font-headline">NexusFi</div>
           <nav className="hidden md:flex items-center gap-8 font-headline text-sm tracking-wide">
-            <a className="text-[#e0e2ea] opacity-70 hover:bg-[#31353b] hover:text-[#00FFA3] transition-all duration-300 px-3 py-1 rounded" href="#">Markets</a>
-            <a className="text-[#e0e2ea] opacity-70 hover:bg-[#31353b] hover:text-[#00FFA3] transition-all duration-300 px-3 py-1 rounded" href="#">Leaderboard</a>
-            <a className="text-[#00FFA3] font-bold border-b-2 border-[#00FFA3] px-3 py-1" href="#">Dashboard</a>
+            <a className="text-[#e0e2ea] opacity-70 hover:bg-[#31353b] hover:text-[#2563EB] transition-all duration-300 px-3 py-1 rounded" href="#">Markets</a>
+            <a className="text-[#e0e2ea] opacity-70 hover:bg-[#31353b] hover:text-[#2563EB] transition-all duration-300 px-3 py-1 rounded" href="#">Leaderboard</a>
+            <a className="text-[#2563EB] font-bold border-b-2 border-[#2563EB] px-3 py-1" href="#">Dashboard</a>
           </nav>
         </div>
         <div className="flex items-center gap-4">
@@ -60,7 +60,7 @@ const Home: React.FC<HomeProps> = () => {
       <aside className="fixed left-0 top-20 h-[calc(100vh-5rem)] w-64 bg-[#181c21] hidden lg:flex flex-col py-6 gap-2 font-body font-semibold text-sm">
         <div className="px-8 mb-6">
           <div className="text-xs font-label text-on-surface-variant uppercase tracking-[0.2em] mb-1">User Hub</div>
-          <div className="text-lg font-headline font-bold text-[#00FFA3]">Dashboard</div>
+          <div className="text-lg font-headline font-bold text-[#2563EB]">Dashboard</div>
         </div>
         <div className="space-y-1">
           <a className="text-[#e0e2ea] opacity-60 mx-4 py-3 px-6 flex items-center gap-3 hover:bg-[#262a30] hover:opacity-100 transition-colors active:translate-x-1" href="#">
@@ -72,7 +72,7 @@ const Home: React.FC<HomeProps> = () => {
           <a className="text-[#e0e2ea] opacity-60 mx-4 py-3 px-6 flex items-center gap-3 hover:bg-[#262a30] hover:opacity-100 transition-colors active:translate-x-1" href="#">
             <span className="material-symbols-outlined">leaderboard</span> Leaderboard
           </a>
-          <a className="bg-[#31353b] text-[#00FFA3] rounded-full mx-4 py-3 px-6 flex items-center gap-3 active:translate-x-1 transition-transform" href="#">
+          <a className="bg-[#31353b] text-[#2563EB] rounded-full mx-4 py-3 px-6 flex items-center gap-3 active:translate-x-1 transition-transform" href="#">
             <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>dashboard</span> Dashboard
           </a>
         </div>
@@ -104,7 +104,7 @@ const Home: React.FC<HomeProps> = () => {
                   <span className="material-symbols-outlined text-3xl align-middle mr-2">send</span>
                   Pay
                 </h2>
-                <span className="text-[#00FFA3] font-headline font-bold">ALGO</span>
+                <span className="text-[#2563EB] font-headline font-bold">ALGO</span>
               </div>
             </div>
             <div className="flex items-center gap-2 mt-6 text-sm text-primary-fixed-dim">
@@ -125,7 +125,7 @@ const Home: React.FC<HomeProps> = () => {
               </h2>
               <div className="text-right">
                 <span className="block text-[10px] text-on-surface-variant uppercase">App ID</span>
-                <span className="text-[#00FFA3] font-bold">747652603</span>
+                <span className="text-[#2563EB] font-bold">747652603</span>
               </div>
             </div>
             <div className="w-full h-3 bg-surface-container-lowest rounded-full overflow-hidden flex">
@@ -194,13 +194,13 @@ const Home: React.FC<HomeProps> = () => {
               <svg className="w-full h-full" preserveAspectRatio="none" viewBox="0 0 1000 300">
                 <defs>
                   <linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0%" stopColor="#00FFA3" stopOpacity={0.3}></stop>
-                    <stop offset="100%" stopColor="#00FFA3" stopOpacity={0}></stop>
+                    <stop offset="0%" stopColor="#2563EB" stopOpacity={0.3}></stop>
+                    <stop offset="100%" stopColor="#2563EB" stopOpacity={0}></stop>
                   </linearGradient>
                 </defs>
-                <path d="M0,250 Q100,220 200,240 T400,180 T600,120 T800,150 T1000,80" fill="none" stroke="#00FFA3" strokeLinecap="round" strokeWidth="4"></path>
+                <path d="M0,250 Q100,220 200,240 T400,180 T600,120 T800,150 T1000,80" fill="none" stroke="#2563EB" strokeLinecap="round" strokeWidth="4"></path>
                 <path d="M0,250 Q100,220 200,240 T400,180 T600,120 T800,150 T1000,80 V300 H0 Z" fill="url(#chartGradient)"></path>
-                <circle className="pulse-dot" cx="1000" cy="80" fill="#00FFA3" r="6"></circle>
+                <circle className="pulse-dot" cx="1000" cy="80" fill="#2563EB" r="6"></circle>
               </svg>
               <div className="absolute inset-0 grid grid-rows-4 pointer-events-none opacity-5">
                 <div className="border-t border-on-surface"></div>
@@ -241,7 +241,7 @@ const Home: React.FC<HomeProps> = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-on-surface">Asset Opt-In</h4>
-                    <p className="text-xs text-on-surface-variant">Action: <span className="text-[#00FFA3] font-bold">Opt-in to any ASA</span></p>
+                    <p className="text-xs text-on-surface-variant">Action: <span className="text-[#2563EB] font-bold">Opt-in to any ASA</span></p>
                   </div>
                 </div>
                 <div className="text-right">
@@ -264,7 +264,7 @@ const Home: React.FC<HomeProps> = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-on-surface">Bank Contract</h4>
-                    <p className="text-xs text-on-surface-variant">Action: <span className="text-[#00FFA3] font-bold">Deposit & Withdraw</span></p>
+                    <p className="text-xs text-on-surface-variant">Action: <span className="text-[#2563EB] font-bold">Deposit & Withdraw</span></p>
                   </div>
                 </div>
                 <div className="text-right">
@@ -324,7 +324,7 @@ const Home: React.FC<HomeProps> = () => {
                       <div className="text-[10px] text-on-surface-variant">ARC-3 Standard</div>
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <div className="text-sm font-headline font-bold text-[#00FFA3]">IPFS</div>
+                      <div className="text-sm font-headline font-bold text-[#2563EB]">IPFS</div>
                       <div className="text-[8px] text-on-surface-variant">PINATA</div>
                     </td>
                   </tr>
@@ -334,7 +334,7 @@ const Home: React.FC<HomeProps> = () => {
                       <div className="text-[10px] text-on-surface-variant">Fungible ASA</div>
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <div className="text-sm font-headline font-bold text-[#00FFA3]">Create</div>
+                      <div className="text-sm font-headline font-bold text-[#2563EB]">Create</div>
                       <div className="text-[8px] text-on-surface-variant">CUSTOM</div>
                     </td>
                   </tr>
@@ -344,7 +344,7 @@ const Home: React.FC<HomeProps> = () => {
                       <div className="text-[10px] text-on-surface-variant">Receive Tokens</div>
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <div className="text-sm font-headline font-bold text-[#00FFA3]">Opt-In</div>
+                      <div className="text-sm font-headline font-bold text-[#2563EB]">Opt-In</div>
                       <div className="text-[8px] text-on-surface-variant">ASA ID</div>
                     </td>
                   </tr>
@@ -354,7 +354,7 @@ const Home: React.FC<HomeProps> = () => {
                       <div className="text-[10px] text-on-surface-variant">App ID: 747652603</div>
                     </td>
                     <td className="px-6 py-4 text-right">
-                      <div className="text-sm font-headline font-bold text-[#00FFA3]">Increment</div>
+                      <div className="text-sm font-headline font-bold text-[#2563EB]">Increment</div>
                       <div className="text-[8px] text-on-surface-variant">ON-CHAIN</div>
                     </td>
                   </tr>
@@ -363,14 +363,14 @@ const Home: React.FC<HomeProps> = () => {
               <div className="p-6">
                 <div className="bg-surface-container-highest rounded-xl p-4 flex items-center gap-4">
                   <div className="w-10 h-10 bg-primary-container/10 rounded-full flex items-center justify-center">
-                    <span className="material-symbols-outlined text-[#00FFA3]">auto_awesome</span>
+                    <span className="material-symbols-outlined text-[#2563EB]">auto_awesome</span>
                   </div>
                   <div>
                     <p className="text-[10px] text-on-surface-variant leading-tight">WALLET STATUS</p>
                     <p className="text-xs font-bold text-on-surface">
                       {activeAddress
-                        ? <>Connected to <span className="text-[#00FFA3]">TestNet</span></>
-                        : <>Connect your <span className="text-[#00FFA3]">Pera Wallet</span> to begin</>
+                        ? <>Connected to <span className="text-[#2563EB]">TestNet</span></>
+                        : <>Connect your <span className="text-[#2563EB]">Pera Wallet</span> to begin</>
                       }
                     </p>
                   </div>
@@ -394,7 +394,7 @@ const Home: React.FC<HomeProps> = () => {
               </div>
             </div>
             <div className="flex-1">
-              <h5 className="text-xs font-bold text-[#00FFA3]">Wallet Connected</h5>
+              <h5 className="text-xs font-bold text-[#2563EB]">Wallet Connected</h5>
               <p className="text-[10px] text-on-surface-variant">Pera Wallet active on TestNet. {ellipseAddress(activeAddress, 4)}</p>
             </div>
           </div>
